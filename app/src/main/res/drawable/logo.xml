@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M256,256m-224,0a224,224 0,1 1,448 0a224,224 0,1 1,-448 0"/>
+    
+    <!-- TVR Text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,200 L150,300 L180,300 L180,250 L220,300 L250,300 L210,240 L250,180 L220,180 L180,230 L180,200 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M270,200 L270,300 L300,300 L300,200 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M320,200 L320,300 L350,300 L350,200 Z"/>
+    
+    <!-- Booking Text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,320 L150,350 L250,350 L250,320 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M270,320 L270,350 L320,350 L320,320 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M340,320 L340,350 L390,350 L390,320 Z"/>
+</vector> 

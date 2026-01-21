@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.tvrbooking" >
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:name=".TvrBookingApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        tools:targetApi="31" >
+
+
+        <activity
+            android:name=".RegisterActivity"
+            android:theme="@style/Theme.TVRBooking"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".BookRideActivity"
+            android:exported="false"
+            android:label="Passenger Booking" />
+        <activity
+            android:name=".DriverModeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false"
+            android:label="Admin Dashboard" />
+        <activity
+            android:name=".ConfirmBookingActivity"
+            android:exported="false"
+            android:label="Confirm Booking"
+            android:parentActivityName=".BookRideActivity" />
+        <activity
+            android:name=".BookingStatusActivity"
+            android:exported="false"
+            android:label="Booking Status"
+            android:parentActivityName=".BookRideActivity" />
+        <activity
+            android:name=".DriverNavigationActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDELlxfDxi-bAEWQkig8XGzceQ5ROyGNAY"/>
+            
+        <!-- Firebase configuration -->
+        <meta-data
+            android:name="firebase_database_url"
+            android:value="https://thesisbooking-6af1f-default-rtdb.asia-southeast1.firebasedatabase.app" />
+
+        <!-- Add Google Play Services Version -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+    </application>
+
+</manifest>

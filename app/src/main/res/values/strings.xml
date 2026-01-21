@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVR Booking</string>
+    <string name="navigate">Navigate</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="submit">Submit</string>
+    <string name="close">Close</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    
+    <!-- Booking -->
+    <string name="pickup_location">Pickup Location</string>
+    <string name="dropoff_location">Dropoff Location</string>
+    <string name="book_ride">Book Ride</string>
+    <string name="finding_driver">Finding Driver…</string>
+    <string name="driver_found">Driver Found!</string>
+    <string name="driver_arriving">Driver is arriving</string>
+    <string name="trip_started">Trip Started</string>
+    <string name="trip_completed">Trip Completed</string>
+    <string name="trip_cancelled">Trip Cancelled</string>
+    
+    <!-- Payment -->
+    <string name="payment">Payment</string>
+    <string name="total_fare">Total Fare</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="cash">Cash</string>
+    <string name="card">Card</string>
+    
+    <!-- Rating -->
+    <string name="rate_trip">Rate Trip</string>
+    <string name="rate_driver">Rate Driver</string>
+    <string name="add_comment">Add Comment (Optional)</string>
+    <string name="rating_submitted">Rating Submitted</string>
+
+    <!-- Google Maps -->
+    <string name="google_maps_key">AIzaSyDEWiaiDYgSXmKWlNy0_jTCERqCB95WJa8Y</string>
+
+    <string name="calculating_route">Calculating the best route...</string>
+</resources>

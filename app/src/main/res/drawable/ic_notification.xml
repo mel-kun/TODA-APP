@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="500"
+    android:viewportHeight="500">
+    
+    <!-- Wheels -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M80,350 A40,40 0 1,1 80,351 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M420,350 A40,40 0 1,1 420,351 Z"/>
+        
+    <!-- Vehicle Body -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M100,150 L350,150 L400,250 L400,350 L100,350 Z"/>
+        
+    <!-- Driver Cabin -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M400,200 L450,200 L450,350 L400,350 Z"/>
+        
+    <!-- TVR Text -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M200,380 L300,380 Q250,380 250,380 L200,380 Z"/>
+</vector> 

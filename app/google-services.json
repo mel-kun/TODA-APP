@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1042615282039",
+    "firebase_url": "https://thesisbooking-6af1f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "thesisbooking-6af1f",
+    "storage_bucket": "thesisbooking-6af1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042615282039:android:dec7cd36d60bc0c5b7d972",
+        "android_client_info": {
+          "package_name": "com.example.tvrbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSOLPtjGyWWPBLlqGrHLsUEvxubuBX_KE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

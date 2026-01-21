@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="500"
+    android:viewportHeight="500">
+    
+    <!-- Wheels -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M80,350 A40,40 0 1,1 80,351 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M420,350 A40,40 0 1,1 420,351 Z"/>
+        
+    <!-- Vehicle Body -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M100,150 L350,150 L400,250 L400,350 L100,350 Z"/>
+        
+    <!-- Driver Cabin -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M400,200 L450,200 L450,350 L400,350 Z"/>
+        
+    <!-- Windows (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M120,170 L330,170 L330,250 L120,250 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M410,220 L440,220 L440,300 L410,300 Z"/>
+</vector> 

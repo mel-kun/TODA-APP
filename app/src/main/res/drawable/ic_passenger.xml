@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="500"
+    android:viewportHeight="500">
+
+    <!-- Head -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M250,100 A50,50 0 1,1 250,101 Z"/>
+
+    <!-- Body -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M175,200 L325,200 L300,400 L200,400 Z"/>
+
+    <!-- Arms -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M175,200 L125,300 L150,310 L200,220 Z"/>
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M325,200 L375,300 L350,310 L300,220 Z"/>
+
+    <!-- Legs -->
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M200,400 L180,500 L220,500 L240,400 Z"/>
+    <path
+        android:fillColor="#0B4C5F"
+        android:pathData="M260,400 L280,500 L320,500 L300,400 Z"/>
+</vector> 

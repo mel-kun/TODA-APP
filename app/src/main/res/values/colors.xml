@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme Colors -->
+    <color name="primary">#2196F3</color>          <!-- Google Blue -->
+    <color name="primary_dark">#1976D2</color>     <!-- Darker Blue -->
+    <color name="primary_light">#BBDEFB</color>    <!-- Light Blue -->
+    <color name="accent">#FF4081</color>           <!-- Material Green -->
+    
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>       <!-- Default Background -->
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#FF9800</color>        <!-- Deep Purple -->
+    <color name="secondary_light">#FFE0B2</color>  <!-- Light Purple -->
+    <color name="secondary_dark">#F57C00</color>   <!-- Dark Purple -->
+    
+    <!-- Neutral Colors -->
+    <color name="surface">#FFFFFF</color>          <!-- Pure White -->
+    <color name="background_light">#F5F5F5</color>       <!-- Off White -->
+    <color name="background_dark">#212121</color>       <!-- Dark Background -->
+    <color name="background_secondary">#F3F4F6</color> <!-- Light Gray -->
+    <color name="background_elevated">#FFFFFF</color>  <!-- White for Cards -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>     <!-- Almost Black -->
+    <color name="text_secondary">#757575</color>   <!-- Dark Gray -->
+    <color name="text_tertiary">#80868B</color>    <!-- Medium Gray -->
+    <color name="text_disabled">#BDC1C6</color>    <!-- Light Gray -->
+    <color name="text_on_primary">#FFFFFF</color>  <!-- White -->
+    <color name="text_on_secondary">#FFFFFF</color><!-- White -->
+    
+    <!-- Status Colors -->
+    <color name="success">#00C853</color>          <!-- Green -->
+    <color name="warning">#FF6D00</color>          <!-- Orange -->
+    <color name="error">#D32F2F</color>            <!-- Red -->
+    <color name="info">#0288D1</color>             <!-- Blue -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#F44336</color>
+    <color name="status_pending">#FFC107</color>
+    <color name="accent_green">#4CAF50</color>
+    
+    <!-- Component Colors -->
+    <color name="divider">#E1E3E5</color>          <!-- Light Gray -->
+    <color name="ripple">#1F000000</color>         <!-- 12% Black -->
+    <color name="scrim">#52000000</color>          <!-- 32% Black -->
+    <color name="overlay">#0F000000</color>        <!-- 6% Black -->
+    
+    <!-- Input Fields -->
+    <color name="input_background">@color/surface</color>
+    <color name="input_border">#DADCE0</color>     <!-- Light Gray -->
+    <color name="input_border_focused">@color/primary</color>
+    <color name="input_text">@color/text_primary</color>
+    <color name="input_hint">@color/text_tertiary</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary">@color/primary</color>
+    <color name="button_secondary">@color/secondary</color>
+    <color name="button_disabled">#E0E0E0</color>
+    <color name="button_text_disabled">#9E9E9E</color>
+    
+    <!-- Navigation -->
+    <color name="nav_bar_background">@color/surface</color>
+    <color name="nav_bar_selected">@color/primary</color>
+    <color name="nav_bar_unselected">@color/text_tertiary</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">@color/surface</color>
+    <color name="card_border">#E8EAED</color>      <!-- Very Light Gray -->
+    <color name="card_shadow">#1A000000</color>    <!-- 10% Black -->
+    
+    <!-- System Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Legacy color mappings -->
+    <color name="light_gray">@color/text_tertiary</color>
+    <color name="dark_blue">@color/background_secondary</color>
+    <color name="primary_dark_blue">@color/primary_dark</color>
+    <color name="accent_blue">@color/primary_light</color>
+    <color name="aqua_light">@color/primary_light</color>
+    <color name="aqua_medium">@color/primary</color>
+    <color name="aqua_dark">@color/primary_dark</color>
+    <color name="aqua_mint">@color/primary_light</color>
+    <color name="aqua_teal">@color/primary</color>
+    <color name="primary_blue">@color/primary</color>
+    <color name="light_blue">@color/primary_light</color>
+    <color name="light_blue_button">@color/button_primary</color>
+    <color name="gray">@color/text_secondary</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="accent_red">#F44336</color>
+    <color name="accent_yellow">#FFC107</color>
+    <color name="route_color">#4285F4</color>
+    <color name="route_color_fallback">#4285F4</color>
+</resources>
